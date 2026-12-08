@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kostas Manolas</title>
+  <style>
+    :root {
+      --bg: #12151c;
+      --surface: #1b202b;
+      --text: #f3f4f6;
+      --muted: #cbd5e1;
+      --accent: #e0a938;
+      --border: #2d3548;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Georgia, serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 16px;
+    }
+
+    header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-family: sans-serif;
+      font-weight: 800;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 1.05rem;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 60px;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      line-height: 1.2;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    .lead {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    section {
+      padding-top: 28px;
+      margin-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      color: var(--text);
+      margin-top: 18px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    ul.palmares-lista,
+    ul.fonti-lista {
+      margin: 12px 0 18px 20px;
+      color: var(--muted);
+    }
+
+    ul.palmares-lista li,
+    ul.fonti-lista li {
+      margin-bottom: 6px;
+    }
+
+    blockquote {
+      border-left: 3px solid var(--accent);
+      padding-left: 16px;
+      margin: 20px 0;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    figure.foto-articolo {
+      margin: 22px 0 26px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    figure.foto-articolo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    figcaption {
+      padding: 10px 14px;
+      font-family: sans-serif;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    main,
+    p,
+    li {
+      overflow-wrap: break-word;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 24px 16px 44px;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+      }
+
+      h2 {
+        font-size: 1.3rem;
+      }
+
+      .lead {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#top" class="logo">Kostas Manolas</a>
+  </header>
+
+  <main id="top">
+    <h1>Kostas Manolas: velocità, duelli e notti europee</h1>
+    <p class="lead">
+      Nato a Nasso nel giugno 1991, il difensore greco ha costruito la sua storia tra Grecia e Serie A con recuperi rapidi, interventi decisi e serate rimaste nella memoria dei tifosi.
+    </p>
+
+    <figure class="foto-articolo">
+      <img src="img/manolas-giovane.jpg" alt="Kostas Manolas in campo">
+    </figure>
+
+    <section id="carriera">
+      <h2>Carriera e palmares</h2>
+      <p>
+        Dopo i primi passi in Grecia con il Thrasyvoulos e l'esperienza formativa all'AEK Atene, dove ha raccolto 84 presenze e 6 gol tra campionato, coppe nazionali ed Europa League, Manolas si è imposto all'attenzione del calcio europeo.
+      </p>
+      <p>
+        Nel 2012 è passato all'Olympiacos, vincendo titoli in patria e giocando in Champions League, fino a guadagnarsi la presenza al Mondiale del 2014 in Brasile con la Nazionale greca, in un gruppo che ha saputo lottare fino agli ottavi di finale.
+      </p>
+
+      <h3>Gli anni in Serie A tra Roma e Napoli</h3>
+      <p>
+        Dal 2014 al 2019 ha vestito la maglia della Roma per cinque stagioni, mettendo insieme 206 presenze e 8 reti e diventando uno dei difensori centrali più impegnativi da affrontare per gli attaccanti del campionato italiano e delle coppe europee.
+      </p>
+      <p>
+        Nell'estate del 2019 si è trasferito al Napoli, dove in tre stagioni ha totalizzato 75 presenze e 4 gol contribuendo alla vittoria della Coppa Italia, prima di fare ritorno all'Olympiacos nel 2022, passare dallo Sharjah, rientrare brevemente in Serie A con la Salernitana nella primavera del 2024 e legarsi anche al Pannaxiakos.
+      </p>
+
+      <h3>Palmares principale</h3>
+      <p>
+        Nel corso della sua carriera ha messo in bacheca diversi trofei tra Grecia, Italia ed Emirati Arabi Uniti:
+      </p>
+      <ul class="palmares-lista">
+        <li><strong>AEK Atene:</strong> 1 Coppa di Grecia (2010–2011).</li>
+        <li><strong>Olympiacos:</strong> campionati greci (tra cui 2012–2013 e 2013–2014, oltre al rientro del 2021–2022) e Coppa di Grecia (2012–2013).</li>
+        <li><strong>Napoli:</strong> 1 Coppa Italia (2019–2020).</li>
+        <li><strong>Sharjah:</strong> trofei nazionali negli Emirati Arabi Uniti (Coppa del Presidente e Coppa di Lega nel 2023).</li>
+      </ul>
+    </section>
+
+    <section id="stile">
+      <h2>Stile in campo</h2>
+      <p>
+        Il tratto più riconoscibile di Manolas era la rapidità nei recuperi quando la squadra restava alta: dove molti centrali soffrono il campo aperto alle spalle, lui riusciva spesso a colmare il distacco con un allungo potente e tempestivo.
+      </p>
+      <p>
+        Nei duelli individuali prediligeva l'intervento diretto, la spinta agonistica e il contatto fisico piuttosto che il temporeggiamento. Questo lo rendeva un marcatore ruvido e difficile da superare, ma anche protagonista di partite sempre tirate, in cui ogni contrasto aveva un peso specifico.
+      </p>
+      <blockquote>
+        Un centrale fatto per gli interventi al limite, per i recuperi all'ultimo respiro e per le partite ad alta tensione.
+      </blockquote>
+    </section>
+
+    <section id="barcellona">
+      <h2>Roma–Barcellona (aprile 2018)</h2>
+      <p>
+        Il 10 aprile 2018, allo Stadio Olimpico, la Roma si giocava il ritorno dei quarti di finale di Champions League dopo la sconfitta per 4-1 dell'andata al Camp Nou. Una rimonta che sembrava quasi proibitiva, ma che ha preso forma minuto dopo minuto grazie all'intensità della squadra.
+      </p>
+      <p>
+        Dopo i gol di Džeko e De Rossi, all'82' su calcio d'angolo battuto da Cengiz Ünder, Manolas si è inserito sul primo palo deviando il pallone alle spalle di ter Stegen: è il gol del 3-0 che ha completato l'impresa, regalato la semifinale alla Roma e consegnato quella rete alla storia recente della Champions League.
+      </p>
+
+      <figure class="foto-articolo">
+        <img src="img/manolas-roma-barcellona.webp" alt="Roma-Barcellona in Champions League nell'aprile 2018">
+        <figcaption>
+          Roma–Barcellona (10 aprile 2018), ritorno dei quarti di finale di Champions League.
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="fonti">
+      <h2>Fonti immagini</h2>
+      <ul class="fonti-lista">
+        <li><strong>Prima immagine:</strong> Il Mio Napoli (ilmionapoli.it).</li>
+        <li><strong>Seconda immagine (Roma–Barcellona, aprile 2018):</strong> The Guardian (foto: Catherine Ivill / Getty Images).</li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+    console.log("Sito Manolas caricato.");
+  </script>
+</body>
+</html>
+   
